@@ -1,3 +1,12 @@
+#Chrono cloud 
+ChronoCloud is a deep learning system for temporal frame interpolation of geostationary satellite imagery. Using a RIFE-inspired architecture with learned optical flow, occlusion-aware fusion, and residual refinement, it predicts realistic intermediate frames between real satellite scans — effectively upsampling GOES/Himawari/INSAT's native 10–30 minute cadence toward near-real-time temporal resolution. This helps close the gap for time-sensitive monitoring tasks like cyclone tracking, wildfire spread, and flash-flood-triggering convection, where classical optical flow methods (Farneback, Lucas-Kanade) blur or fail on fast, non-rigid cloud motion.
+
+
+
+
+
+
+
 # Satellite frame interpolation (LiteRIFE)
 
 AI/ML optical-flow-based frame interpolation for geostationary satellite
